@@ -1,0 +1,154 @@
+{
+  "whatsapp": "905825510262",
+  "phone_display": "+90 582 551 02 62",
+  "products": [
+    {
+      "slug": "capsules",
+      "active": true,
+      "order": 1,
+      "image": "assets/products/capsules-front.jpg",
+      "gallery": [
+        "assets/products/capsules-front.jpg",
+        "assets/products/capsules-left.jpg",
+        "assets/products/capsules-right.jpg"
+      ],
+      "i18n": {
+        "tr": {
+          "name": "S Figura Slim Kapsül",
+          "tagline": "Günlük rutin için özenle seçilmiş 5 bileşen",
+          "description": "L-Karnitin, Lepidium (Maca), Kolajen, Moringa ve Reishi Mantarı'nı bir arada sunan günlük takviye edici gıda. Dengeli yaşam tarzınızı desteklemek için tasarlandı.",
+          "packaging": "30 Kapsül",
+          "usage": "Günde 1 kapsül, sabah aç karnına bir bardak su ile alınır.",
+          "ingredients": "L-Karnitin, Lepidium, Kolajen, Moringa, Reishi Mantarı",
+          "storage": "Serin, kuru ve güneş ışığından uzak yerde saklayınız.",
+          "warnings": [
+            "Takviye edici gıdadır, ilaç değildir.",
+            "Hamile kadınlar kullanmamalıdır.",
+            "Çocukların ulaşamayacağı yerde saklayınız.",
+            "Serin ve kuru yerde, kapağı kapalı olarak muhafaza ediniz.",
+            "Herhangi bir hastalığınız varsa kullanmadan önce doktorunuza veya uzmanınıza danışınız."
+          ]
+        },
+        "en": {
+          "name": "S Figura Slim Capsules",
+          "tagline": "Five carefully selected ingredients for your daily routine",
+          "description": "A daily food supplement combining L-Carnitine, Lepidium (Maca), Collagen, Moringa and Reishi Mushroom. Designed to support a balanced lifestyle.",
+          "packaging": "30 Capsules",
+          "usage": "Take 1 capsule daily, in the morning on an empty stomach, with a glass of water.",
+          "ingredients": "L-Carnitine, Lepidium, Collagen, Moringa, Reishi Mushroom",
+          "storage": "Store in a cool, dry place away from direct sunlight.",
+          "warnings": [
+            "This is a food supplement, not a medicine.",
+            "Not to be used by pregnant women.",
+            "Keep out of reach of children.",
+            "Store in a cool, dry place with the lid closed.",
+            "If you have any medical condition, consult your doctor or specialist before use."
+          ]
+        },
+        "ru": {
+          "name": "S Figura Slim, капсулы",
+          "tagline": "Пять тщательно отобранных компонентов для ежедневного рациона",
+          "description": "Пищевая добавка для ежедневного приёма, сочетающая L-карнитин, лепидиум (маку), коллаген, морингу и гриб рейши. Создана для поддержки сбалансированного образа жизни.",
+          "packaging": "30 капсул",
+          "usage": "Принимать по 1 капсуле в день, утром натощак, запивая стаканом воды.",
+          "ingredients": "L-карнитин, лепидиум, коллаген, моринга, гриб рейши",
+          "storage": "Хранить в прохладном, сухом месте, защищённом от прямых солнечных лучей.",
+          "warnings": [
+            "Пищевая добавка, не является лекарственным средством.",
+            "Не применять беременным женщинам.",
+            "Хранить в недоступном для детей месте.",
+            "Хранить в прохладном сухом месте с закрытой крышкой.",
+            "При наличии каких-либо заболеваний проконсультируйтесь с врачом до применения."
+          ]
+        },
+        "kk": {
+          "name": "S Figura Slim капсулалары",
+          "tagline": "Күнделікті бір капсулада мұқият таңдалған бес компонент",
+          "description": "Күнделікті қабылдауға арналған тағамдық қоспа: L-карнитин, лепидиум (мака), коллаген, моринга және рейши саңырауқұлағын біріктіреді. Теңгерімді өмір салтын қолдауға арналған.",
+          "packaging": "30 капсула",
+          "usage": "Күніне 1 капсуладан, таңертең аш қарынға бір стақан сумен қабылданады.",
+          "ingredients": "L-карнитин, лепидиум, коллаген, моринга, рейши саңырауқұлағы",
+          "storage": "Салқын, құрғақ жерде, күн сәулесінен алыс сақтаңыз.",
+          "warnings": [
+            "Бұл тағамдық қоспа, дәрі емес.",
+            "Жүкті әйелдерге қолдануға болмайды.",
+            "Балалар қолы жетпейтін жерде сақтаңыз.",
+            "Салқын, құрғақ жерде, қақпағы жабық күйде сақтаңыз.",
+            "Егер сізде қандай да бір ауру болса, қолданар алдында дәрігеріңізге кеңесіңіз."
+          ]
+        }
+      }
+    },
+    {
+      "slug": "collagen-coffee",
+      "active": true,
+      "order": 2,
+      "image": "assets/products/collagen-coffee.jpg",
+      "gallery": [
+        "assets/products/collagen-coffee.jpg"
+      ],
+      "i18n": {
+        "tr": {
+          "name": "S Figura Slim Kolajen Kahve",
+          "tagline": "Bitkisel karışımlı kolajen kahve",
+          "description": "Bitkisel karışımlı kolajen kahve, günlük rutininize kolayca eklenebilecek bir takviye edici gıdadır.",
+          "packaging": "",
+          "usage": "",
+          "ingredients": "",
+          "storage": "Serin ve kuru yerde, kapağı kapalı olarak muhafaza ediniz.",
+          "warnings": [
+            "Takviye edici gıdadır, ilaç değildir.",
+            "Hamile veya emziren kadınlar kullanmadan önce doktoruna danışmalıdır.",
+            "Çocukların ulaşamayacağı yerde saklayınız.",
+            "Herhangi bir hastalığınız varsa kullanmadan önce doktorunuza danışınız."
+          ]
+        },
+        "en": {
+          "name": "S Figura Slim Collagen Coffee",
+          "tagline": "Herbal blended collagen coffee",
+          "description": "A herbal blended collagen coffee food supplement that fits easily into your daily routine.",
+          "packaging": "",
+          "usage": "",
+          "ingredients": "",
+          "storage": "Store in a cool, dry place with the lid closed.",
+          "warnings": [
+            "This is a food supplement, not a medicine.",
+            "Pregnant or breastfeeding women should consult their doctor before use.",
+            "Keep out of reach of children.",
+            "If you have any medical condition, consult your doctor before use."
+          ]
+        },
+        "ru": {
+          "name": "S Figura Slim, коллагеновый кофе",
+          "tagline": "Коллагеновый кофе с травяной смесью",
+          "description": "Коллагеновый кофе с травяной смесью — пищевая добавка, которую легко включить в ежедневный рацион.",
+          "packaging": "",
+          "usage": "",
+          "ingredients": "",
+          "storage": "Хранить в прохладном сухом месте с закрытой крышкой.",
+          "warnings": [
+            "Пищевая добавка, не является лекарственным средством.",
+            "Беременным и кормящим женщинам перед применением необходимо проконсультироваться с врачом.",
+            "Хранить в недоступном для детей месте.",
+            "При наличии заболеваний проконсультируйтесь с врачом до применения."
+          ]
+        },
+        "kk": {
+          "name": "S Figura Slim коллаген кофесі",
+          "tagline": "Шөптер қоспасы бар коллаген кофе",
+          "description": "Шөптер қоспасы бар коллаген кофе — күнделікті рационға оңай қосуға болатын тағамдық қоспа.",
+          "packaging": "",
+          "usage": "",
+          "ingredients": "",
+          "storage": "Салқын, құрғақ жерде, қақпағы жабық күйде сақтаңыз.",
+          "warnings": [
+            "Бұл тағамдық қоспа, дәрі емес.",
+            "Жүкті және емізетін әйелдер қолданар алдында дәрігерге кеңесуі тиіс.",
+            "Балалар қолы жетпейтін жерде сақтаңыз.",
+            "Егер сізде қандай да бір ауру болса, қолданар алдында дәрігеріңізге кеңесіңіз."
+          ]
+        }
+      }
+    }
+  ]
+}
