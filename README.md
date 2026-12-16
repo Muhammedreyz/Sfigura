@@ -9,9 +9,9 @@ Site: https://sfiguraslim.com
 - `qr/`: matbaa için hazır QR dosyaları (SVG önerilir).
 
 ## Ürün QR kodları
-QR adresleri sabittir: `https://sfiguraslim.com/?p=<slug>`
-- Kapsül: `?p=capsules`
-- Kolajen kahve: `?p=collagen-coffee`
+QR adresleri sabittir: `https://sfiguraslim.com/urun.html?p=<slug>`
+- Kapsül: `urun.html?p=capsules`
+- Kolajen kahve: `urun.html?p=collagen-coffee`
 
 İçerik panelden değiştiğinde QR'ı yeniden basmak gerekmez. Yeni ürün için panelin QR sekmesinden SVG indirilir.
 
